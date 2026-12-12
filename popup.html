@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ad Blocker</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { width: 220px; margin: 0; padding: 16px; font: 14px system-ui, sans-serif; text-align: center; }
+    h1 { font-size: 15px; margin: 0 0 12px; }
+    button {
+      width: 100%; padding: 14px; border: 0; border-radius: 10px;
+      font: 600 16px system-ui, sans-serif; color: #fff; background: #6b7280; cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: #15803d; }
+    button:focus-visible { outline: 3px solid #2f7de1; outline-offset: 2px; }
+    p { margin: 10px 0 0; font-size: 12px; opacity: .75; }
+  </style>
+</head>
+<body>
+  <h1>Ad Blocker</h1>
+  <button id="toggle" type="button" aria-pressed="true">On</button>
+  <p>Reload the page after switching.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

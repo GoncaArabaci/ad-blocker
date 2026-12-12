@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "requestDomains": ["decafeligiblyhad.com", "subgumgutwise.com", "lumbarssweepup.com"],
+      "resourceTypes": ["main_frame", "sub_frame", "script", "xmlhttprequest", "image", "other"]
+    }
+  }
+]

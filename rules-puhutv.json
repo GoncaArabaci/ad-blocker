@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "initiatorDomains": ["puhutv.com"],
+      "requestDomains": [
+        "imasdk.googleapis.com",
+        "doubleclick.net",
+        "googlesyndication.com",
+        "2mdn.net",
+        "fundingchoicesmessages.google.com",
+        "criteo.com",
+        "criteo.net"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "initiatorDomains": ["puhutv.com"],
+      "urlFilter": "||ads.dygdigital.com/services/pauseroll"
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "initiatorDomains": ["puhutv.com"],
+      "urlFilter": "||yorum.io/sdk/shoppable-ads"
+    }
+  }
+]
