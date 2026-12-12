@@ -1,7 +1,8 @@
 const button = document.getElementById("toggle");
+const status = document.getElementById("status");
 
 function show(enabled) {
-  button.textContent = enabled ? "On" : "Off";
+  status.textContent = enabled ? "On" : "Off";
   button.setAttribute("aria-pressed", String(enabled));
 }
 
